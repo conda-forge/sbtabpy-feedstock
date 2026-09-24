@@ -1,12 +1,12 @@
-{% set version = "1.0.8" %}
+{% set version = "1.1.1" %}
 
 package:
   name: sbtabpy
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/s/sbtabpy/sbtabpy-{{ version }}.tar.gz
-  sha256: b8b543b09ed0a1d2dbe342b98de279432b624d0133740abee182f011cbf7dd9d
+  url: https://files.pythonhosted.org/packages/source/s/sbtabpy/sbtabpy-{{ version }}.tar.gz
+  sha256: c09e16bc77f4ec1ad8857019ad23aa575237f62f2a942d882a028a4b3222a167
 
 build:
   entry_points:
