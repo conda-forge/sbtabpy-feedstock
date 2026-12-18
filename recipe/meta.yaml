@@ -18,18 +18,12 @@ build:
 requirements:
   host:
     - python {{ python_min }}
-    - setuptools >=61
+    - setuptools >=77
     - wheel
     - setuptools-git-versioning >=2.0,<3
     - pip
   run:
     - python >={{ python_min }}
-    - python-libsbml >=5.0
-    - numpy >=2.0
-    - scipy >=1.13
-    - openpyxl >=2.5
-    - pandas >=2.0
-    - pyarrow >=14.0.1
 
 test:
   imports:
